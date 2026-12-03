@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-03T21:17:29.915Z",
+ "updatedAt": "2026-12-03T21:41:51.233Z",
  "intervals": [
   "15m",
   "1h",
@@ -12,10 +12,10 @@
    "name": "애플",
    "market": "US",
    "currency": "USD",
-   "price": 345.849,
+   "price": 346.85,
    "prevClose": 350.95,
-   "changePct": -1.45,
-   "time": 1796330598
+   "changePct": -1.17,
+   "time": 1796331601
   },
   {
    "symbol": "NVDA",
@@ -42,9 +42,9 @@
    "name": "S&P500 ETF",
    "market": "US",
    "currency": "USD",
-   "price": 739.27,
+   "price": 739.18,
    "prevClose": 738.86,
-   "changePct": 0.06,
+   "changePct": 0.04,
    "time": 1796331600
   },
   {
