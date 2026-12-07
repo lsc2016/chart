@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-07T18:16:46.142Z",
+ "updatedAt": "2026-12-07T18:39:52.636Z",
  "intervals": [
   "15m",
   "1h",
@@ -12,40 +12,40 @@
    "name": "애플",
    "market": "US",
    "currency": "USD",
-   "price": 346.89,
+   "price": 348.16,
    "prevClose": 345.87,
-   "changePct": 0.29,
-   "time": 1796667389
+   "changePct": 0.66,
+   "time": 1796668776
   },
   {
    "symbol": "NVDA",
    "name": "엔비디아",
    "market": "US",
    "currency": "USD",
-   "price": 129.96,
+   "price": 129.89,
    "prevClose": 138.81,
-   "changePct": -6.38,
-   "time": 1796667393
+   "changePct": -6.43,
+   "time": 1796668777
   },
   {
    "symbol": "TSLA",
    "name": "테슬라",
    "market": "US",
    "currency": "USD",
-   "price": 365.74,
+   "price": 366.6,
    "prevClose": 410.65,
-   "changePct": -10.94,
-   "time": 1796667394
+   "changePct": -10.73,
+   "time": 1796668781
   },
   {
    "symbol": "SPY",
    "name": "S&P500 ETF",
    "market": "US",
    "currency": "USD",
-   "price": 720.68,
+   "price": 721.47,
    "prevClose": 728.08,
-   "changePct": -1.02,
-   "time": 1796667398
+   "changePct": -0.91,
+   "time": 1796668783
   },
   {
    "symbol": "005930.KS",
