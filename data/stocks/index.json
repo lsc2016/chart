@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-08T21:13:07.316Z",
+ "updatedAt": "2026-12-08T21:38:34.015Z",
  "intervals": [
   "15m",
   "1h",
@@ -42,10 +42,10 @@
    "name": "S&P500 ETF",
    "market": "US",
    "currency": "USD",
-   "price": 724.37,
+   "price": 724.36,
    "prevClose": 721.14,
    "changePct": 0.45,
-   "time": 1796763599
+   "time": 1796763600
   },
   {
    "symbol": "005930.KS",
