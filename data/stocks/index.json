@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-10T21:15:10.633Z",
+ "updatedAt": "2026-12-10T21:40:16.108Z",
  "intervals": [
   "15m",
   "1h",
@@ -42,9 +42,9 @@
    "name": "S&P500 ETF",
    "market": "US",
    "currency": "USD",
-   "price": 703.72,
+   "price": 703.5,
    "prevClose": 724.75,
-   "changePct": -2.9,
+   "changePct": -2.93,
    "time": 1796936400
   },
   {
