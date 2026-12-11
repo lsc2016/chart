@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-11T06:28:17.570Z",
+ "updatedAt": "2026-12-11T06:53:21.588Z",
  "intervals": [
   "15m",
   "1h",
@@ -52,30 +52,30 @@
    "name": "삼성전자",
    "market": "KR",
    "currency": "KRW",
-   "price": 176700,
+   "price": 175900,
    "prevClose": 186900,
-   "changePct": -5.46,
-   "time": 1796969291
+   "changePct": -5.89,
+   "time": 1796970612
   },
   {
    "symbol": "000660.KS",
    "name": "SK하이닉스",
    "market": "KR",
    "currency": "KRW",
-   "price": 1167000,
+   "price": 1165000,
    "prevClose": 1268000,
-   "changePct": -7.97,
-   "time": 1796969293
+   "changePct": -8.12,
+   "time": 1796970623
   },
   {
    "symbol": "035420.KS",
    "name": "NAVER",
    "market": "KR",
    "currency": "KRW",
-   "price": 159300,
+   "price": 159000,
    "prevClose": 164500,
-   "changePct": -3.16,
-   "time": 1796969295
+   "changePct": -3.34,
+   "time": 1796970615
   }
  ]
 }
